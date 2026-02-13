@@ -1,4 +1,5 @@
 # Real-Time Facial Phenotype Bio-Scanner with Holographic HUD
+By Ashwin Asthana
 
 A production-grade computer vision system that performs real-time facial phenotype analysis and displays results in a futuristic holographic biometric interface.
 
@@ -245,3 +246,4 @@ For issues or questions, please review the code documentation and ensure all dep
 ---
 
 **Remember**: This is a visual phenotype simulator, not a genetic test. Always use responsibly and ethically.
+Made by Ashwin Asthana
