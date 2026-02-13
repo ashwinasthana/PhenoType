@@ -1,0 +1,58 @@
+{
+  "Northern Europe": {
+    "skin_tone": ["fair", "light"],
+    "eye_colors": ["blue", "green", "gray"],
+    "nose_width_ratio": [0.24, 0.30],
+    "nose_length_ratio": [0.45, 0.52],
+    "lip_fullness": [0.30, 0.42],
+    "face_shape": ["oval", "long"]
+  },
+  "Southern Europe": {
+    "skin_tone": ["light", "medium"],
+    "eye_colors": ["brown", "hazel", "green"],
+    "nose_width_ratio": [0.28, 0.35],
+    "nose_length_ratio": [0.48, 0.56],
+    "lip_fullness": [0.35, 0.48],
+    "face_shape": ["oval", "round"]
+  },
+  "East Asia": {
+    "skin_tone": ["light", "medium"],
+    "eye_colors": ["brown", "dark"],
+    "nose_width_ratio": [0.30, 0.38],
+    "nose_length_ratio": [0.40, 0.48],
+    "lip_fullness": [0.32, 0.42],
+    "face_shape": ["round", "heart"]
+  },
+  "South Asia": {
+    "skin_tone": ["medium", "tan", "brown"],
+    "eye_colors": ["brown", "dark"],
+    "nose_width_ratio": [0.30, 0.40],
+    "nose_length_ratio": [0.48, 0.58],
+    "lip_fullness": [0.35, 0.48],
+    "face_shape": ["oval", "round"]
+  },
+  "West Africa": {
+    "skin_tone": ["brown", "dark"],
+    "eye_colors": ["brown", "dark"],
+    "nose_width_ratio": [0.35, 0.45],
+    "nose_length_ratio": [0.45, 0.55],
+    "lip_fullness": [0.45, 0.60],
+    "face_shape": ["round", "square"]
+  },
+  "Middle East": {
+    "skin_tone": ["medium", "tan"],
+    "eye_colors": ["brown", "hazel", "green"],
+    "nose_width_ratio": [0.28, 0.36],
+    "nose_length_ratio": [0.50, 0.60],
+    "lip_fullness": [0.35, 0.48],
+    "face_shape": ["oval", "long"]
+  },
+  "Latin America": {
+    "skin_tone": ["light", "medium", "tan"],
+    "eye_colors": ["brown", "hazel"],
+    "nose_width_ratio": [0.28, 0.38],
+    "nose_length_ratio": [0.45, 0.55],
+    "lip_fullness": [0.38, 0.52],
+    "face_shape": ["oval", "round", "heart"]
+  }
+}
